@@ -37,6 +37,18 @@ function HomePage() {
           professionals.
         </p>
         <p className="text-sm">
+          My side quest is{" "}
+          <a
+            href="https://counterform-olive.vercel.app/"
+            className="text-zinc-400 hover:text-zinc-500"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Counterform
+          </a>
+          , an independent interactive studio.
+        </p>
+        <p className="text-sm">
           I graduated from the University of Melbourne with a Bachelor of
           Commerce and Masters of Information Technology at the end of 2022.
         </p>
