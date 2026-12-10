@@ -39,7 +39,7 @@ function HomePage() {
         <p className="text-sm">
           My side quest is{" "}
           <a
-            href="https://counterform-olive.vercel.app/"
+            href="https://counterform.space"
             className="text-zinc-400 hover:text-zinc-500"
             target="_blank"
             rel="noopener noreferrer"
