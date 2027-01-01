@@ -1,6 +1,6 @@
 export const site = {
   name: 'Sandon Lai',
-  url: 'https://www.sandonl.dev',
+  url: 'https://sandonl.com',
   description: 'Sandon Lai is an AI and software engineer in Melbourne, building tools for legal professionals and writing about software, AI and language learning.',
 }
 

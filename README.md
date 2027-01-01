@@ -55,7 +55,7 @@ The post appears at `/posts/my-new-post`. Use a unique slug; the posts page list
 
 ## Search and AI discovery
 
-The public site redirects to `https://www.sandonl.dev`. Its canonical origin and shared description live in `src/lib/seo.ts`.
+The public site uses `https://sandonl.com`. Its canonical origin and shared description live in `src/lib/seo.ts`.
 
 - Each page defines its own title, description, canonical URL and social sharing metadata.
 - JSON-LD describes Sandon, the website and individual blog posts using their existing metadata.
@@ -69,4 +69,4 @@ The site already serves article text in its HTML, so crawlers can read it withou
 
 `llms.txt` is a [proposed format](https://llmstxt.org/), not a promise of indexing or AI citations. [Google's guidance](https://developers.google.com/search/docs/appearance/ai-features) recommends the same sound SEO foundations for its AI search features.
 
-After deployment, submit `https://www.sandonl.dev/sitemap.xml` in Google Search Console and Bing Webmaster Tools. Account verification and sitemap submission are separate from these code changes.
+After deployment, submit `https://sandonl.com/sitemap.xml` in Google Search Console and Bing Webmaster Tools. Account verification and sitemap submission are separate from these code changes.
