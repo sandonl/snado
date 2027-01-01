@@ -44,7 +44,7 @@ function HomePage() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Counterform
+            counterform
           </a>
           , an independent interactive studio.
         </p>
